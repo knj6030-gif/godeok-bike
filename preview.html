@@ -8,6 +8,10 @@
   iframe.mid{width:768px}
 </style></head>
 <body>
-  <figure><figcaption>390px · 휴대폰</figcaption><iframe src="./?v=9" title="390 미리보기"></iframe></figure>
-  <figure><figcaption>768px · 태블릿</figcaption><iframe class="mid" src="./?v=9" title="768 미리보기"></iframe></figure>
+  <figure><figcaption>390px · 휴대폰</figcaption><iframe title="390 미리보기"></iframe></figure>
+  <figure><figcaption>768px · 태블릿</figcaption><iframe class="mid" title="768 미리보기"></iframe></figure>
+<script>
+  var q = location.search || ('?v=' + Date.now());
+  [].forEach.call(document.querySelectorAll('iframe'), function(f){ f.src = './' + q; });
+</script>
 </body></html>
