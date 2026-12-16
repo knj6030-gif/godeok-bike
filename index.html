@@ -160,11 +160,15 @@
     background:var(--navy);color:#fff;
     display:flex;flex-direction:column;
   }
-  .hero__media{position:relative;margin:0;min-height:270px;height:46vh;max-height:520px}
-  .hero__media img{width:100%;height:100%;object-fit:cover;object-position:52% 45%}
+  .hero__media{
+    position:relative;margin:0;min-height:270px;height:46vh;max-height:520px;
+    background:#f7f9fc;display:flex;align-items:center;justify-content:center;
+    padding:18px 14px;
+  }
+  .hero__media img{width:100%;height:100%;object-fit:contain;object-position:50% 50%}
   .hero__media::after{
-    content:"";position:absolute;inset:0;
-    background:linear-gradient(180deg,rgba(10,37,64,.55) 0%,rgba(10,37,64,.12) 35%,rgba(10,37,64,.72) 88%,#0a2540 100%);
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,rgba(247,249,252,0) 60%,rgba(10,37,64,.08) 84%,rgba(10,37,64,.5) 100%);
   }
   .hero__body{position:relative;padding:8px 0 40px}
   .hero__body .wrap{position:relative;z-index:2}
@@ -212,12 +216,10 @@
   }
   @media (min-width:900px){
     .hero{display:grid;grid-template-columns:1.02fr 1.18fr;align-items:stretch;min-height:min(78vh,660px)}
-    .hero__media{order:2;height:auto;max-height:none;min-height:0}
-    .hero__media img{object-position:58% 50%}
+    .hero__media{order:2;height:auto;max-height:none;min-height:0;padding:44px 40px}
+    .hero__media img{object-position:50% 50%}
     .hero__media::after{
-      background:
-        linear-gradient(90deg,#0a2540 0%,rgba(10,37,64,.82) 14%,rgba(10,37,64,.28) 42%,rgba(10,37,64,0) 62%),
-        linear-gradient(0deg,rgba(10,37,64,.55),transparent 42%);
+      background:linear-gradient(180deg,rgba(247,249,252,0) 72%,rgba(10,37,64,.05) 90%,rgba(10,37,64,.14) 100%);
     }
     .hero__body{order:1;display:flex;align-items:center;padding:64px 0 68px}
     .hero__sub{font-size:16.5px}
@@ -545,7 +547,7 @@
   <!-- 히어로 -->
   <section class="hero">
     <figure class="hero__media">
-      <img src="store-exterior.jpg" width="1500" height="1125" alt="고덕바이크 매장 외관. 유리로 된 전면 쇼룸과 GIANT 간판" fetchpriority="high">
+      <img src="propel-sl0-2027.jpg" width="1600" height="1200" alt="2027 자이언트 프로펠 어드밴스 SL 0 Red (Superspeed Blue)" fetchpriority="high">
     </figure>
     <div class="hero__body">
       <div class="wrap">
@@ -651,6 +653,10 @@
       </div>
 
       <div class="gallery sec-body">
+        <figure class="tile reveal">
+          <img src="store-exterior.jpg" width="1500" height="1125" alt="고덕바이크 매장 외관. 유리로 된 전면 쇼룸과 GIANT 간판" loading="lazy">
+          <figcaption><span>Exterior</span>매장 외관 · 고덕여염6길</figcaption>
+        </figure>
         <figure class="tile reveal">
           <img src="showroom-giant.jpg" width="1500" height="1125" alt="고덕바이크 매장 안, GIANT 로드·MTB 자전거가 진열된 벽면 쇼룸" loading="lazy">
           <figcaption><span>Showroom</span>GIANT 로드 · MTB 쇼룸</figcaption>
